@@ -47,3 +47,8 @@ h1 {
 p {
     font-weight: bold;
 }
+
+#prevGuess {
+    background-color: #bfbfbf;
+    color: black;
+}

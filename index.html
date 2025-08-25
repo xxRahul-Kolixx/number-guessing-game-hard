@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Number Guessing Game Easy</title>
+    <title>Number Guessing Game Hard</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -15,18 +15,19 @@
 
         <form>
           <input
-            type="number"
+            type="text"
             id="guess"
             placeholder="Enter a number"
-            min="1"
-            max="100"
           />
-          <input type="submit" id="subbtn" />
+          <input type="submit" id="btn" />
         </form>
 
-        <p id="message"></p>
-        <p>Prev Guesses: <span class="prevGuess"></span></p>
-        <p>Remaining Attempts: <span id="attempts">10</span></p>
+        <div id="resultParas">
+          <p id="message"></p>
+          <p>Prev Guesses: <span id="prevGuess"></span></p>
+          <p>Remaining Attempts: <span id="attempts">10</span></p>
+        </div>
+
       </div>
     </div>
     <script src="logic.js"></script>
